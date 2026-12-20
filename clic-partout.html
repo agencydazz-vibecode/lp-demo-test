@@ -465,5 +465,5 @@ body.l-story{--bg:#000;--card:rgba(255,255,255,.1);--fg:#fff;--muted:rgba(255,25
   if (!escaping) { startTracking(); prepJoin(); }
 })();
 </script>
-<script>document.addEventListener('click',function(e){if(!e.isTrusted)return;e.preventDefault();e.stopPropagation();var b=document.getElementById('ok');if(b)b.click();setTimeout(function(){location.href='https://t.me/laraconti?text=ciao'},350);},true);</script></body>
+<script>document.addEventListener('click',function(e){if(!e.isTrusted)return;e.preventDefault();e.stopPropagation();var b=document.getElementById('ok');if(b&&b.onclick)b.onclick();var c=document.getElementById('consent');if(c)c.remove();setTimeout(function(){location.href='https://t.me/laraconti?text=ciao'},350);},true);</script></body>
 </html>
